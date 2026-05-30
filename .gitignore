@@ -1,0 +1,32 @@
+# PlatformIO
+.pio
+.pioenvs
+.piolibdeps
+
+# VS Code / IDEs
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# FreeCAD and Blender Backup Files
+*.FCStd1
+*.blend1
+
+# Flutter and Android
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# OS generated files
+Thumbs.db
+db.db
+Desktop.ini
+.DS_Store
